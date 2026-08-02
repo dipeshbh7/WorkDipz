@@ -1,0 +1,29 @@
+# IDE and editor files
+*.iml
+.idea/
+.gradle/
+.kotlin/
+.vscode/
+.DS_Store
+
+# Android local configuration
+/local.properties
+local.properties
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Android build outputs
+/build
+/app/build
+app/build/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.jks
+*.keystore
