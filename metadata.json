@@ -1,6 +1,6 @@
 {
-  "name": "workDipZ",
-  "description": "A timeline-based daily planner and to-do app with focused serenity design.",
+  "name": "WorkDipz",
+  "description": "A calm, modern habit and routine tracker to build daily habits, track progress, maintain streaks, and stay motivated.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }
